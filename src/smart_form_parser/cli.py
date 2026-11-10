@@ -12,6 +12,8 @@ from .parser import FormParser
 from .schema import schema_names
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="smart-form-parser",
